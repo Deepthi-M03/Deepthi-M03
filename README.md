@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# Deepthi M.
+# Deepthi Manikandan
 
 ### AI & Data Science Student · Full-Stack Developer · Problem Solver
 
